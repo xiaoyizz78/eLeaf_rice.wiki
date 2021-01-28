@@ -1,2 +1,4 @@
-Welcome to the eLeaf_rice wiki! It's under construction. And I expect that the contents here will cover Developer's Guide and Theory Guide.
+Welcome to the eLeaf_rice wiki!  
+UNDER CONSTRUCTION.  
+My expectation is that contents here will cover Developer's Guide and Theory Guide.  
 
